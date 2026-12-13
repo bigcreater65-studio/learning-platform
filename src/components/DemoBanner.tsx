@@ -10,7 +10,7 @@ export function DemoBanner() {
       <Info className="h-3.5 w-3.5 flex-shrink-0" aria-hidden="true" />
       <span>
         <strong>Concept Project</strong> by{' '}
-        <a href="https://abhishek-sain.github.io/bigcreater65/" className="underline hover:text-white" target="_blank" rel="noopener noreferrer">
+        <a href="https://bigcreater65-studio.github.io/website/" className="underline hover:text-white" target="_blank" rel="noopener noreferrer">
           BIGCREATER65
         </a>{' '}
         &mdash; a fully interactive demo. Courses, instructors, and enrollment are for demonstration only.

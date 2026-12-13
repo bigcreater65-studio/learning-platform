@@ -4,7 +4,7 @@ export function Footer() {
       <p className="text-lg font-bold">LEARNHUB</p>
       <p className="mx-auto mt-2 max-w-md text-xs text-white/60">
         A concept learning platform demo designed and built by{' '}
-        <a href="https://abhishek-sain.github.io/bigcreater65/" className="underline hover:text-white" target="_blank" rel="noopener noreferrer">
+        <a href="https://bigcreater65-studio.github.io/website/" className="underline hover:text-white" target="_blank" rel="noopener noreferrer">
           BIGCREATER65
         </a>
         . Not a real institution.
